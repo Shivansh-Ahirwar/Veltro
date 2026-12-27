@@ -1,0 +1,20 @@
+========== TERMINAL 1: MYSQL ==========
+
+cd ~/Veltro && docker compose up -d mysql
+
+
+
+========== TERMINAL 2: SPRING BOOT BACKEND ==========
+
+cd ~/Veltro/backend && mvn spring-boot:run
+
+
+
+========== TERMINAL 3: EXPO FRONTEND + IOS ==========
+
+cd ~/Veltro && npx expo start --ios
+
+
+========= TERMINAL 4: FOR CODEX =========
+
+cd ~/Veltro && codex --no-daemon
