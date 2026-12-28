@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "New App",
-    "slug": "new-app",
+    "name": "Veltro",
+    "slug": "veltro",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "android": {
-      "package": "com.example.newapp"
+      "package": "com.veltro.app"
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.example.newapp"
+      "bundleIdentifier": "com.veltro.app"
     },
     "plugins": ["expo-secure-store", "expo-status-bar"]
   }
